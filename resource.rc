@@ -1,0 +1,5 @@
+// Resource file for FastPDF Viewer
+#include "resource.h"
+
+// Application Icon
+IDI_APP_ICON ICON "logo.ico"
